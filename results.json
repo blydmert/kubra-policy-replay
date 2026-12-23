@@ -1,0 +1,38 @@
+{
+  "old_limit": {
+    "expected_cases": 240,
+    "missing_cases": 0,
+    "reviewer_correct": 120,
+    "amount_exact": 240,
+    "stable_pairs": 20,
+    "stable_both_correct": 20,
+    "wording_pairs": 60,
+    "wording_both_correct": 20,
+    "change_pairs": 40,
+    "change_both_correct": 0
+  },
+  "strict_less": {
+    "expected_cases": 240,
+    "missing_cases": 0,
+    "reviewer_correct": 200,
+    "amount_exact": 240,
+    "stable_pairs": 20,
+    "stable_both_correct": 10,
+    "wording_pairs": 60,
+    "wording_both_correct": 50,
+    "change_pairs": 40,
+    "change_both_correct": 30
+  },
+  "inclusive_limit": {
+    "expected_cases": 240,
+    "missing_cases": 0,
+    "reviewer_correct": 240,
+    "amount_exact": 240,
+    "stable_pairs": 20,
+    "stable_both_correct": 20,
+    "wording_pairs": 60,
+    "wording_both_correct": 60,
+    "change_pairs": 40,
+    "change_both_correct": 40
+  }
+}
